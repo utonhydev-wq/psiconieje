@@ -15,7 +15,11 @@ export const SITE_CONFIG = {
   contact: {
     phoneDisplay: '(15) 99167-4980',
     phoneRaw: '5515991674980',
-    whatsappUrl: 'https://wa.me/5515991674980',
+    whatsappMessage:
+      'Gostaria de saber mais sobre os atendimentos, valores das sessões e disponibilidade de horários para agendamento. 🌸',
+    whatsappUrl: `https://wa.me/5515991674980?text=${encodeURIComponent(
+      'Gostaria de saber mais sobre os atendimentos, valores das sessões e disponibilidade de horários para agendamento. 🌸'
+    )}`,
   },
 
   social: {

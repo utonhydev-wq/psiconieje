@@ -80,7 +80,7 @@ export function ContactSection() {
               className="inline-flex min-h-[50px] items-center justify-center gap-2.5 rounded-full bg-[#6B4F43] px-8 py-3.5 text-sm sm:text-base font-medium text-[#FCF9F7] shadow-[0_10px_28px_-10px_rgba(107,79,67,0.5)] transition-all duration-150 hover:bg-[#563E34] hover:-translate-y-0.5 whitespace-nowrap"
             >
               <WhatsAppIcon className="h-5 w-5 shrink-0" />
-              <span>Conversar pelo WhatsApp</span>
+              <span>Agendar atendimento pelo WhatsApp</span>
             </a>
           </div>
         </Reveal>

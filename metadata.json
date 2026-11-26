@@ -1,0 +1,6 @@
+{
+  "name": "Niéje Pino — Psicóloga de Mulheres",
+  "description": "BioSite oficial da psicóloga Niéje Pino (CRP 06/165628). Atendimento presencial em Piedade/SP e on-line, agendamento pelo WhatsApp e e-book gratuito.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
